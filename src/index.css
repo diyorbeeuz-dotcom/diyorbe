@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --page-bg: #edf1ec;
+  --card-bg: rgba(255, 255, 255, .96);
+  --panel-bg: #fbfcfb;
+  --soft: #f2f5f2;
+  --free-bg: #edf7f1;
+  --text: #1e2a23;
+  --muted: #7b877f;
+  --line: #e4e9e5;
+  --card-border: rgba(60, 90, 70, .10);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--page-bg);
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+:root[data-theme="dark"] {
+  --page-bg: #171c19;
+  --card-bg: rgba(31, 38, 34, .98);
+  --panel-bg: #252e29;
+  --soft: #29332e;
+  --free-bg: #26382e;
+  --text: #edf4ef;
+  --muted: #9ba9a0;
+  --line: #39443e;
+  --card-border: rgba(202, 220, 209, .09);
+}
+* { box-sizing: border-box; }
+html { min-width: 320px; background: var(--page-bg); }
+body { min-width: 320px; min-height: 100vh; margin: 0; }
+button, input { font-family: inherit; }
+button:focus-visible, a:focus-visible { outline: 3px solid rgba(47,139,87,.35); outline-offset: 2px; }
+#root { width: 100%; min-height: 100vh; margin: 0; border: 0; text-align: left; display: block; }
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+}
